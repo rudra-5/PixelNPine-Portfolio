@@ -7,9 +7,9 @@ const team = [
         role: 'Full Stack Developer',
         bio: 'Passionate about building scalable web applications and creating seamless user experiences. Specializes in React, Node.js, and cloud technologies.',
         links: {
-            github: '#',
-            linkedin: '#',
-            email: 'rudra@pixelnpine.com'
+            github: 'https://github.com/rudra-5',
+            linkedin: 'https://www.linkedin.com/in/rudra-lakhani-4b29601bb/',
+            email: 'rudralakhani2005@gmail.com'
         }
     },
     {
@@ -19,7 +19,7 @@ const team = [
         links: {
             github: '#',
             linkedin: '#',
-            email: 'usman@pixelnpine.com'
+            email: 'usman2431010@gmail.com'
         }
     },
     {
@@ -29,7 +29,7 @@ const team = [
         links: {
             github: '#',
             linkedin: '#',
-            email: 'hammad@pixelnpine.com'
+            email: 'hammaddurrani2277@gmail.com'
         }
     }
 ];
@@ -61,15 +61,21 @@ const Team = () => {
                             <p className={styles.bio}>{member.bio}</p>
                             
                             <div className={styles.links}>
-                                <a href={member.links.github} aria-label="GitHub" target="_blank" rel="noopener noreferrer">
-                                    <Github size={18} />
-                                </a>
-                                <a href={member.links.linkedin} aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
-                                    <Linkedin size={18} />
-                                </a>
-                                <a href={`mailto:${member.links.email}`} aria-label="Email">
-                                    <Mail size={18} />
-                                </a>
+                                {member.links.github && member.links.github !== '#' && (
+                                    <a href={member.links.github} aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+                                        <Github size={18} />
+                                    </a>
+                                )}
+                                {member.links.linkedin && member.links.linkedin !== '#' && (
+                                    <a href={member.links.linkedin} aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                                        <Linkedin size={18} />
+                                    </a>
+                                )}
+                                {member.links.email && (
+                                    <a href={`mailto:${member.links.email}`} aria-label="Email">
+                                        <Mail size={18} />
+                                    </a>
+                                )}
                             </div>
                         </div>
                     ))}

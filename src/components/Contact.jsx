@@ -2,9 +2,9 @@ import { Mail, Github, Linkedin, MapPin } from 'lucide-react';
 import styles from './Contact.module.css';
 
 const teamEmails = [
-    { name: 'Rudra Lakhani', email: 'rudra@pixelnpine.com' },
-    { name: 'Usman Farooq', email: 'usman@pixelnpine.com' },
-    { name: 'Hammad Durrani', email: 'hammad@pixelnpine.com' }
+    { name: 'Rudra Lakhani', email: 'rudralakhani2005@gmail.com' },
+    { name: 'Usman Farooq', email: 'usman2431010@gmail.com' },
+    { name: 'Hammad Durrani', email: 'hammaddurrani2277@gmail.com' }
 ];
 
 const Contact = () => {
@@ -41,10 +41,10 @@ const Contact = () => {
                     </div>
 
                     <div className={`${styles.social} reveal`}>
-                        <a href="https://github.com/pixelnpine" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <a href="https://github.com/rudra-5" target="_blank" rel="noopener noreferrer" aria-label="Rudra's GitHub">
                             <Github size={22} />
                         </a>
-                        <a href="https://linkedin.com/company/pixelnpine" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <a href="https://www.linkedin.com/in/rudra-lakhani-4b29601bb/" target="_blank" rel="noopener noreferrer" aria-label="Rudra's LinkedIn">
                             <Linkedin size={22} />
                         </a>
                     </div>

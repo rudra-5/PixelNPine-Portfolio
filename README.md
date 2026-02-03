@@ -1,10 +1,10 @@
-# Synora - Digital Excellence Portfolio
+# PixelNPine - Digital Excellence Portfolio
 
-A cutting-edge, futuristic portfolio website for Synora, a tech consultancy pioneering innovative digital solutions through advanced technology and exceptional design.
+A cutting-edge, futuristic portfolio website for PixelNPine, a tech consultancy pioneering innovative digital solutions through advanced technology and exceptional design.
 
 ## 🚀 About
 
-Synora represents the convergence of synergy and aurora—bringing together collaborative innovation with the ethereal beauty of cutting-edge technology. This portfolio website showcases our advanced services, precision methodology, and commitment to engineering digital excellence.
+PixelNPine represents the convergence of synergy and aurora—bringing together collaborative innovation with the ethereal beauty of cutting-edge technology. This portfolio website showcases our advanced services, precision methodology, and commitment to engineering digital excellence.
 
 ## ✨ Features
 
@@ -44,7 +44,7 @@ Synora represents the convergence of synergy and aurora—bringing together coll
 1. Clone the repository
 ```bash
 git clone <repository-url>
-cd synora
+cd pixelnpine
 ```
 
 2. Install dependencies
@@ -73,7 +73,7 @@ npm run preview
 ## 📁 Project Structure
 
 ```
-synora/
+pixelnpine/
 ├── public/              # Static assets
 ├── src/
 │   ├── components/      # React components
@@ -109,7 +109,7 @@ synora/
 - Hero section with dynamic gradient backgrounds
 - Advanced web development services
 - Strategic methodology (4-phase approach)
-- Why choose Synora (4 key differentiators)
+- Why choose PixelNPine (4 key differentiators)
 - Futuristic call-to-action section
 - Footer with social links and contact info
 
@@ -149,7 +149,7 @@ synora/
 Edit the CSS variables in `src/index.css`:
 ```css
 :root {
-  /* Synora Aurora Theme */
+  /* PixelNPine Aurora Theme */
   --primary-purple: #7C3AED;
   --secondary-cyan: #06B6D4;
   --accent-pink: #EC4899;
@@ -169,14 +169,19 @@ Edit the CSS variables in `src/index.css`:
 
 ## 📧 Contact
 
-For inquiries about Synora services:
-- Email: hello@synora.tech
-- Phone: (123) 456-7890
+For inquiries about PixelNPine services, reach out to any of us:
+- Rudra Lakhani: rudralakhani2005@gmail.com
+- Usman Farooq: usman2431010@gmail.com
+- Hammad Durrani: hammaddurrani2277@gmail.com
+
+Connect with Rudra:
+- LinkedIn: https://www.linkedin.com/in/rudra-lakhani-4b29601bb/
+- GitHub: https://github.com/rudra-5  
 
 ## 📄 License
 
-This project is created for Synora. All rights reserved.
+This project is created for PixelNPine. All rights reserved.
 
 ---
 
-Built with ⚡ by Synora - Pioneering Digital Excellence
+Built with ⚡ by PixelNPine - Pioneering Digital Excellence
