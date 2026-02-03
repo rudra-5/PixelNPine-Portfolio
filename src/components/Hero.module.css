@@ -1,0 +1,122 @@
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding-top: 80px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    position: relative;
+    z-index: 1;
+}
+
+.content {
+    text-align: center;
+}
+
+.intro {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 1.5rem;
+    animation: fadeIn 1s ease-out;
+}
+
+.headline {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    animation-delay: 0.1s;
+}
+
+.highlight {
+    color: var(--primary-light);
+    display: inline;
+}
+
+.subheadline {
+    font-size: clamp(1rem, 1.5vw, 1.2rem);
+    line-height: 1.7;
+    color: var(--text-secondary);
+    margin-bottom: 2.5rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    animation-delay: 0.2s;
+}
+
+.ctaButtons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    animation-delay: 0.3s;
+}
+
+.ctaButtons .btn,
+.ctaButtons button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.scrollIndicator {
+    position: absolute;
+    bottom: 3rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background: transparent;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    padding: 0.5rem;
+    transition: all var(--transition-fast);
+    animation: bounce 2s ease-in-out infinite;
+}
+
+.scrollIndicator:hover {
+    color: var(--text-primary);
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateX(-50%) translateY(0);
+    }
+    50% {
+        transform: translateX(-50%) translateY(8px);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: calc(100vh - 60px);
+        padding-top: 100px;
+    }
+
+    .container {
+        padding: 0 1.5rem;
+    }
+
+    .ctaButtons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .ctaButtons .btn,
+    .ctaButtons button {
+        width: 100%;
+        max-width: 280px;
+        justify-content: center;
+    }
+
+    .scrollIndicator {
+        display: none;
+    }
+}
