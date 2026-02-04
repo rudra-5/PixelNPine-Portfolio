@@ -24,8 +24,8 @@ const team = [
     },
     {
         name: 'Hammad Durrani',
-        role: 'Developer',
-        bio: 'Focused on delivering high-quality software solutions. Skilled in multiple programming languages and always eager to learn new technologies.',
+        role: 'Full Stack Developer',
+        bio: 'Full-stack developer specializing in sophisticated frontend design and seamless system integration.',
         links: {
             github: '#',
             linkedin: '#',
@@ -55,11 +55,11 @@ const Team = () => {
                             <div className={styles.avatar}>
                                 <span>{member.name.split(' ').map(n => n[0]).join('')}</span>
                             </div>
-                            
+
                             <h3 className={styles.name}>{member.name}</h3>
                             <p className={styles.role}>{member.role}</p>
                             <p className={styles.bio}>{member.bio}</p>
-                            
+
                             <div className={styles.links}>
                                 {member.links.github && member.links.github !== '#' && (
                                     <a href={member.links.github} aria-label="GitHub" target="_blank" rel="noopener noreferrer">

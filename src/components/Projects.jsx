@@ -3,46 +3,32 @@ import styles from './Projects.module.css';
 
 const projects = [
     {
-        title: 'E-Commerce Platform',
-        description: 'A full-featured online store with product management, shopping cart, and secure checkout. Built with React and Node.js.',
-        tags: ['React', 'Node.js', 'MongoDB', 'Stripe'],
-        github: '#',
-        live: '#'
+        title: 'Artspace – Boutique Design & Events Studio',
+        description: 'Client website for Artspace, a boutique design and events studio, showcasing their services, portfolio, and brand story with a clean, modern layout.',
+        tags: ['Client Project', 'Next.js', 'Responsive Design'],
+        github: null,
+        live: 'https://artspace.ae/'
     },
     {
-        title: 'Task Management App',
-        description: 'Collaborative project management tool with real-time updates, task assignments, and progress tracking.',
-        tags: ['Next.js', 'TypeScript', 'PostgreSQL', 'WebSocket'],
-        github: '#',
-        live: '#'
+        title: 'Responsible Solutions IT Services (RSIS UAE)',
+        description: 'Client website for Responsible Solutions IT Services (RSIS UAE), presenting their services and company information with a professional, business-focused design.',
+        tags: ['Client Project', 'Corporate Website', 'Responsive Design'],
+        github: null,
+        live: 'https://www.rsisuae.com/'
     },
     {
-        title: 'Portfolio Website',
-        description: 'Modern, responsive portfolio website showcasing creative work with smooth animations and clean design.',
-        tags: ['React', 'CSS Modules', 'Vite'],
-        github: '#',
-        live: '#'
+        title: 'UOWD Tech Club Website',
+        description: 'Official website for the UOWD Tech Club, built to highlight events, initiatives, and resources for students interested in technology.',
+        tags: ['Community', 'React', 'Open Source'],
+        github: 'https://github.com/UOWD-Tech-Club/Tech-Club-Website',
+        live: null
     },
     {
-        title: 'Weather Dashboard',
-        description: 'Real-time weather application with location-based forecasts, interactive maps, and historical data visualization.',
-        tags: ['React', 'Weather API', 'Chart.js'],
-        github: '#',
-        live: '#'
-    },
-    {
-        title: 'Blog Platform',
-        description: 'Content management system with markdown support, user authentication, and SEO optimization.',
-        tags: ['Next.js', 'Prisma', 'MDX'],
-        github: '#',
-        live: '#'
-    },
-    {
-        title: 'Mobile Fitness App',
-        description: 'Cross-platform fitness tracking application with workout plans, progress charts, and social features.',
-        tags: ['React Native', 'Firebase', 'Redux'],
-        github: '#',
-        live: '#'
+        title: 'EdVerse',
+        description: 'An educational platform project focused on delivering interactive learning experiences, built as a collaborative effort.',
+        tags: ['Education', 'Web App', 'Team Project'],
+        github: 'https://github.com/BuildersFTW/EdVerse',
+        live: null
     }
 ];
 
@@ -76,14 +62,18 @@ const Projects = () => {
                             </div>
                             
                             <div className={styles.cardLinks}>
-                                <a href={project.github} aria-label="View code on GitHub" target="_blank" rel="noopener noreferrer">
-                                    <Github size={18} />
-                                    <span>Code</span>
-                                </a>
-                                <a href={project.live} aria-label="View live project" target="_blank" rel="noopener noreferrer">
-                                    <ExternalLink size={18} />
-                                    <span>Live</span>
-                                </a>
+                                {project.github && (
+                                    <a href={project.github} aria-label="View code on GitHub" target="_blank" rel="noopener noreferrer">
+                                        <Github size={18} />
+                                        <span>Code</span>
+                                    </a>
+                                )}
+                                {project.live && (
+                                    <a href={project.live} aria-label="View live project" target="_blank" rel="noopener noreferrer">
+                                        <ExternalLink size={18} />
+                                        <span>Live</span>
+                                    </a>
+                                )}
                             </div>
                         </div>
                     ))}

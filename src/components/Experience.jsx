@@ -6,16 +6,16 @@ const experiences = [
         person: 'Rudra Lakhani',
         items: [
             {
-                title: 'Full Stack Developer',
-                company: 'Tech Company',
-                period: '2023 - Present',
-                description: 'Building and maintaining web applications using React, Node.js, and AWS. Leading frontend architecture decisions.'
+                title: 'Head of Web Dev Team',
+                company: 'University Tech Club',
+                period: 'Jul 2025 - Present',
+                description: 'Leading the Web Development team, guiding full stack projects and overseeing the tech club website and other key initiatives.'
             },
             {
-                title: 'Software Developer Intern',
-                company: 'Startup Inc.',
-                period: '2022 - 2023',
-                description: 'Developed features for customer-facing applications. Collaborated with design team on UI/UX improvements.'
+                title: 'Full Stack Developer – Web Dev Team',
+                company: 'University Tech Club',
+                period: 'Sep 2024 - Jun 2025',
+                description: 'Worked as a full stack developer in the Web Dev team, building multiple websites individually and in a team, including the main tech club website.'
             }
         ]
     },
@@ -23,16 +23,16 @@ const experiences = [
         person: 'Usman Farooq',
         items: [
             {
-                title: 'Software Engineer',
-                company: 'Enterprise Solutions',
-                period: '2023 - Present',
-                description: 'Developing backend services and APIs. Working with databases and optimizing system performance.'
+                title: 'Freelance Web Application Developer',
+                company: 'LINKIVIA',
+                period: '2024 - Present',
+                description: 'Collaborated with a creative agency to build a tailored internal event management web app, delivered on time with strong client feedback and references.'
             },
             {
-                title: 'Junior Developer',
-                company: 'Digital Agency',
-                period: '2022 - 2023',
-                description: 'Built websites and web applications for various clients. Gained experience in agile development practices.'
+                title: 'Software Development Intern',
+                company: 'FACTS Computer Software House',
+                period: 'Jul 2024 – Aug 2024 · Dubai',
+                description: 'Designed and developed an AI-powered chatbot to support inventory and data analysis, using modular architecture and data-aware responses. Recognized by senior developers and managers for innovation and performance.'
             }
         ]
     },
@@ -40,16 +40,16 @@ const experiences = [
         person: 'Hammad Durrani',
         items: [
             {
-                title: 'Developer',
-                company: 'Software Firm',
+                title: 'Full Stack Developer',
+                company: 'Freelance & Enterprise Projects',
                 period: '2023 - Present',
-                description: 'Working on diverse projects involving web and mobile development. Learning new technologies and frameworks.'
+                description: 'Architecting enterprise-grade applications for startups and established businesses. Delivering scalable, high-performance solutions using React, Next.js, TypeScript, Python, Node.js, and Django.'
             },
             {
-                title: 'Freelance Developer',
-                company: 'Self-employed',
-                period: '2022 - 2023',
-                description: 'Completed various freelance projects for small businesses. Developed custom solutions to meet client needs.'
+                title: 'Computer Science Graduate',
+                company: 'University of Wollongong Dubai',
+                period: '2020 - 2024',
+                description: 'Graduated with expertise in full-stack development, database architecture (PostgreSQL, MongoDB), and cloud deployment. Specialized in building production-ready solutions that balance technical precision with exceptional user experience.'
             }
         ]
     }
@@ -74,7 +74,7 @@ const Experience = () => {
                             style={{ animationDelay: `${index * 0.1}s` }}
                         >
                             <h3 className={styles.personName}>{exp.person}</h3>
-                            
+
                             <div className={styles.timeline}>
                                 {exp.items.map((item, itemIndex) => (
                                     <div key={itemIndex} className={styles.item}>
